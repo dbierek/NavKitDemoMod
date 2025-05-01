@@ -1,9 +1,9 @@
 {
 	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
 	"version": "0.1.0",
-	"id": "YourPreferredAlias.AnIDForTheMod",
-	"name": "Test Mod",
-	"description": "A truly amazing mod",
-	"authors": ["Your Preferred Alias"],
+	"id": "AtomicForce.NavKitDemoMod",
+	"name": "NavKit Demo Mod",
+	"description": "A mod to test NavKit generated files",
+	"authors": ["AtomicForce"],
 	"frameworkVersion": "2.25.1"
 }
