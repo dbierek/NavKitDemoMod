@@ -9,6 +9,7 @@ node_modules
 .idea/shelf
 .idea/editor.xml
 
+navkit-source/
 
 # Generated CMake / build system files (should NEVER be committed)
 .idea/*.iml
